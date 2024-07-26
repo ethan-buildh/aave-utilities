@@ -58,6 +58,7 @@ export class UiPoolDataProvider implements UiPoolDataProviderInterface {
   private readonly _contract: UiPoolDataProviderContract;
 
   private readonly chainId: number;
+
   /**
    * Constructor
    * @param context The ui pool data provider context
@@ -190,6 +191,9 @@ export class UiPoolDataProvider implements UiPoolDataProviderInterface {
         debtCeilingDecimals: reserveRaw.debtCeilingDecimals.toNumber(),
         isSiloedBorrowing: reserveRaw.isSiloedBorrowing,
         flashLoanEnabled: reserveRaw.flashLoanEnabled,
+        virtualAccActive: reserveRaw.virtualAccActive,
+        virtualUnderlyingBalance:
+          reserveRaw.virtualUnderlyingBalance.toString(),
       }),
     );
 
